@@ -1,0 +1,8 @@
+/guestbook.txt
+/welcome.txt
+/config.bak
+/archives/*
+!/archives/.gitkeep
+/uploads/*
+!/uploads/.htaccess
+!/uploads/.gitkeep
