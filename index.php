@@ -9,7 +9,7 @@ $tasks = [
   'task6.php' => '6. Read CSV and build a table',
   'task7.php' => '7. Copy log files into an archive',
   'task8.php' => '8. Safe visit counter with flock()',
-  'task9.php' => '9. Safely delete a file from downloads',
+  'delete.php' => '9. Safely delete a file from downloads',
 ];
 ?>
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PHP File Handling Lab</title><link rel="stylesheet" href="style.css"></head>

@@ -1,6 +1,6 @@
 # PHP File Handling Lab
 
-Nine PHP examples: writing a text file, reading lines, renaming a file, an append-only guestbook, safe image upload, CSV reading, archiving `.log` files, a locked counter, and safe file deletion.
+Nine PHP examples: writing a text file, reading lines, renaming a file, an append-only guestbook, safe image upload, CSV reading, archiving `.log` files, a locked counter, and safe file deletion (`delete.php?file=...`).
 
 ## Run
 
